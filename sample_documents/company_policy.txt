@@ -1,0 +1,21 @@
+Company Support Policy
+
+Customers can contact support through email, chat, or phone. Standard support is available Monday through Friday from 9 AM to 6 PM Pacific Time.
+
+Priority support is available 24/7 for enterprise customers. Enterprise customers receive a guaranteed first response within 2 hours.
+
+Refund Policy
+
+Customers may request a refund within 30 days of purchase. Refunds are only available for annual subscriptions and must be reviewed by the billing team.
+
+Security Policy
+
+All customer documents are encrypted at rest. Access to customer files is restricted using role-based permissions. Public access to document storage is not allowed.
+
+Data Retention Policy
+
+Uploaded documents are stored for 90 days by default. Customers may request early deletion of documents by contacting support.
+
+Product Information
+
+The AI Support Assistant helps support teams answer questions from uploaded documentation. The system retrieves relevant document sections before generating an answer.
